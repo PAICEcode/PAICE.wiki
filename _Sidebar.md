@@ -1,5 +1,7 @@
 # Table of contents
 * [Home](https://github.com/PAICEcode/PAICE/wiki)
+  * [What is PAICE](https://github.com/PAICEcode/PAICE/wiki#what-is-paice)
+  * [Citation](https://github.com/PAICEcode/PAICE/wiki#citation)
 * [Installation](https://github.com/PAICEcode/PAICE/wiki/Installation)
   * [CRAN](https://github.com/PAICEcode/PAICE/wiki/Installation#cran)
   * [GitHub](https://github.com/PAICEcode/PAICE/wiki/Installation#github)
