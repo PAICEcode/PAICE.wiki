@@ -1,2 +1,2 @@
 **PAICE**  
-[Alberto J. Coello (Maintainer)](https://github.com/albertojcoello) | [Publication](https://onlinelibrary.wiley.com/doi/abs/10.1111/jbi.14341) | [CRAN](https://cran.r-project.org/web/packages/PAICE/index.html)
+[Publication](https://onlinelibrary.wiley.com/doi/abs/10.1111/jbi.14341) | [Alberto J. Coello (Maintainer)](https://github.com/albertojcoello) | [CRAN](https://cran.r-project.org/web/packages/PAICE/index.html)
