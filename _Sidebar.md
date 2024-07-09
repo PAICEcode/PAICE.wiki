@@ -8,3 +8,4 @@
 * [Preparing your data files](https://github.com/PAICEcode/PAICE/wiki/Preparing-your-data-files)
   * [Haplotype distribution ranges](https://github.com/PAICEcode/PAICE/wiki/Preparing-your-data-files#haplotype-distribution-ranges)
   * [Haplotype network](https://github.com/PAICEcode/PAICE/wiki/Preparing-your-data-files#haplotype-network)
+* [Minimum number of colonization events](https://github.com/PAICEcode/PAICE/wiki/Minimum-number-of-colonization-events)
