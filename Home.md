@@ -2,8 +2,6 @@
   <img src="https://github.com/PAICEcode/PAICE/assets/47033657/fad6a044-0e41-4799-aae2-8cf00aafae2f" width="200" height="200">
 </p>
 
-**WIKI IN PROGRESS**
-
 # What is PAICE
 PAICE is the acronym of Phylogeographic Analysis of Island Colonization Events, a haplotype-based method to estimate the number of inter-island colonization events experienced by a species in an island-like system. This method was originally designed for oceanic archipelagos, but it work for every island-like system in which a biogeographic barriers exist among populations.
 
