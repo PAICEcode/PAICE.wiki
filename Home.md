@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/PAICEcode/PAICE/assets/47033657/fad6a044-0e41-4799-aae2-8cf00aafae2f" alt="Logo of PAICE" width="200" height="200">
+  <img src="https://github.com/PAICEcode/PAICE/assets/47033657/fad6a044-0e41-4799-aae2-8cf00aafae2f" width="200" height="200">
 </p>
 
 **WIKI IN PROGRESS**
