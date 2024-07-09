@@ -15,3 +15,6 @@
     * [Equations](https://github.com/PAICEcode/PAICE/wiki/Asymptotic-estimators-of-colonization-events#equations)
       * [Field sampling](https://github.com/PAICEcode/PAICE/wiki/Asymptotic-estimators-of-colonization-events#field-sampling)
       * [Genetic sampling](https://github.com/PAICEcode/PAICE/wiki/Asymptotic-estimators-of-colonization-events#genetic-sampling)
+* [Plot results](https://github.com/PAICEcode/PAICE/wiki/Plot-results)
+  * [Rarefaction curves](https://github.com/PAICEcode/PAICE/wiki/Plot-results#rarefaction-curves)
+  * [Asymptotic estimators](https://github.com/PAICEcode/PAICE/wiki/Plot-results#asymptotic-estimators)
