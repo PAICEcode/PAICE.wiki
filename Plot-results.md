@@ -1,7 +1,7 @@
-PAICE can plot rarefaction curves and asymptotic estimators once they are calculated. The example data `CmonsRare` (rarefaction curves for _Cistus monspeliensis_ in the Canarian archipelago) is used in this page to plot results.
+PAICE can plot rarefaction curves and asymptotic estimators once they are calculated. The example data `CmonsRare` (rarefaction curves for _Cistus monspeliensis_ in the Canarian archipelago) is used on this page to plot results.
 
 # Rarefaction curves
-Rarefaction curves can be plotted in an interactive way (i.e., a clic in the graphical area of R is required to change between the first and the second plot). To draw both plots at the same time divide the graphical area:
+Rarefaction curves can be plotted in an interactive way (i.e., a click in the graphical area of R is required to change between the first and the second plot). To draw both plots at the same time divide the graphical area:
 
 ```r
 par(mfrow = c(1, 2))
