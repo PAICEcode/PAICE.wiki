@@ -8,6 +8,6 @@ PAICE is the acronym for Phylogeographic Analysis of Island Colonization Events,
 This method creates rarefaction curves to estimate the number of colonization events accounting for sample size considering both individual/population sampling and genetic sampling. For additional information, see our publication (Coello et al. [2022](https://onlinelibrary.wiley.com/doi/abs/10.1111/jbi.14341)).
 
 # Citation
-To cite this package use the original publication in _Journal of Biogeography_:
+To cite this package, use the original publication in _Journal of Biogeography_:
 
 Coello, A. J., Fernández-Mazuecos, M., Heleno, R. H. & Vargas, P. (2022). PAICE: A new R package to estimate the number of inter-island colonizations considering haplotype data and sample size. _Journal of Biogeography_ 49(4): 577–589. [https://doi.org/10.1111/jbi.14341](https://doi.org/10.1111/jbi.14341)
